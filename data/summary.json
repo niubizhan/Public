@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-05T23:40:45.252Z",
+  "generatedAt": "2026-12-06T23:47:56.512Z",
   "mode": "remote:https://tvbox44-crawler.pages.dev",
-  "durationMs": 112674,
+  "durationMs": 96404,
   "sites": [
     {
       "site": "fofoys",
@@ -19,11 +19,11 @@
       "site": "piaoys",
       "name": "飘花影视",
       "mode": "remote",
-      "home": 68,
-      "categories": 384,
+      "home": 70,
+      "categories": 377,
       "search": 43,
       "detail": 1,
-      "play": "https://v13.rstu6.com/202508/31/UwubQN0tHf20/video/index.m3u8",
+      "play": "https://v6.rstu6.com/202311/15/cpAkukr0Dc1/video/index.m3u8",
       "errors": [],
       "error": ""
     },
