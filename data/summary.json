@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-08T05:56:41.817Z",
+  "generatedAt": "2026-12-09T03:08:12.470Z",
   "mode": "remote:https://tvbox44-crawler.pages.dev",
-  "durationMs": 85850,
+  "durationMs": 105844,
   "sites": [
     {
       "site": "fofoys",
@@ -19,8 +19,8 @@
       "site": "piaoys",
       "name": "飘花影视",
       "mode": "remote",
-      "home": 69,
-      "categories": 375,
+      "home": 70,
+      "categories": 378,
       "search": 43,
       "detail": 1,
       "play": "https://v6.rstu6.com/202311/15/cpAkukr0Dc1/video/index.m3u8",
