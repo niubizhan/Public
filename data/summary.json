@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-10T07:17:17.271Z",
+  "generatedAt": "2026-12-11T08:48:35.701Z",
   "mode": "remote:https://tvbox44-crawler.pages.dev",
-  "durationMs": 91407,
+  "durationMs": 95559,
   "sites": [
     {
       "site": "fofoys",
@@ -19,7 +19,7 @@
       "site": "piaoys",
       "name": "飘花影视",
       "mode": "remote",
-      "home": 68,
+      "home": 70,
       "categories": 380,
       "search": 43,
       "detail": 1,
@@ -37,12 +37,12 @@
       "detail": 0,
       "play": "",
       "errors": [
-        "home: HTTP 522 https://www.ixcyy.tv/",
+        "home: HTTP 520 https://www.ixcyy.tv/",
         "category-1: HTTP 444 https://www.ixcyy.tv/v/1.html",
         "category-2: HTTP 444 https://www.ixcyy.tv/v/2.html",
         "判定：该站点当前不可达（连续失败 3 步），已跳过剩余步骤"
       ],
-      "error": "home: HTTP 522 https://www.ixcyy.tv/ | category-1: HTTP 444 https://www.ixcyy.tv/v/1.html | category-2: HTTP 444 https://www.ixcyy.tv/v/2.html | 判定：该站点当前不可达（连续失败 3 步），已跳过剩余步骤"
+      "error": "home: HTTP 520 https://www.ixcyy.tv/ | category-1: HTTP 444 https://www.ixcyy.tv/v/1.html | category-2: HTTP 444 https://www.ixcyy.tv/v/2.html | 判定：该站点当前不可达（连续失败 3 步），已跳过剩余步骤"
     }
   ]
 }
