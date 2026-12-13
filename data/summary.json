@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-12T09:01:57.658Z",
+  "generatedAt": "2026-12-13T07:17:19.366Z",
   "mode": "remote:https://tvbox44-crawler.pages.dev",
-  "durationMs": 116771,
+  "durationMs": 190298,
   "sites": [
     {
       "site": "fofoys",
@@ -20,10 +20,10 @@
       "name": "飘花影视",
       "mode": "remote",
       "home": 70,
-      "categories": 378,
+      "categories": 381,
       "search": 43,
       "detail": 1,
-      "play": "https://v6.rstu6.com/202311/15/cpAkukr0Dc1/video/index.m3u8",
+      "play": "https://c1.rrcdnbf6.com/video/louxiadefangke/HD国语/index.m3u8",
       "errors": [],
       "error": ""
     },
@@ -39,10 +39,10 @@
       "errors": [
         "home: HTTP 522 https://www.ixcyy.tv/",
         "category-1: HTTP 444 https://www.ixcyy.tv/v/1.html",
-        "category-2: HTTP 444 https://www.ixcyy.tv/v/2.html",
+        "category-2: HTTP 522 https://www.ixcyy.tv/v/2.html",
         "判定：该站点当前不可达（连续失败 3 步），已跳过剩余步骤"
       ],
-      "error": "home: HTTP 522 https://www.ixcyy.tv/ | category-1: HTTP 444 https://www.ixcyy.tv/v/1.html | category-2: HTTP 444 https://www.ixcyy.tv/v/2.html | 判定：该站点当前不可达（连续失败 3 步），已跳过剩余步骤"
+      "error": "home: HTTP 522 https://www.ixcyy.tv/ | category-1: HTTP 444 https://www.ixcyy.tv/v/1.html | category-2: HTTP 522 https://www.ixcyy.tv/v/2.html | 判定：该站点当前不可达（连续失败 3 步），已跳过剩余步骤"
     }
   ]
 }
