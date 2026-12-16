@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-16T08:20:44.710Z",
+  "generatedAt": "2026-12-16T23:40:10.647Z",
   "mode": "remote:https://tvbox44-crawler.pages.dev",
-  "durationMs": 206317,
+  "durationMs": 49596,
   "sites": [
     {
       "site": "fofoys",
@@ -19,18 +19,13 @@
       "site": "piaoys",
       "name": "飘花影视",
       "mode": "remote",
-      "home": 69,
-      "categories": 251,
-      "search": 0,
-      "detail": 0,
-      "play": "",
-      "errors": [
-        "category-27: HTTP 500 https://www.piaoys.com/sort/27.html",
-        "search-庆余年: HTTP 500 https://www.piaoys.com/sou/-------------.html?wd=%E5%BA%86%E4%BD%99%E5%B9%B4",
-        "search-斗罗大陆: HTTP 500 https://www.piaoys.com/sou/-------------.html?wd=%E6%96%97%E7%BD%97%E5%A4%A7%E9%99%86",
-        "判定：该站点当前不可达（连续失败 3 步），已跳过剩余步骤"
-      ],
-      "error": "category-27: HTTP 500 https://www.piaoys.com/sort/27.html | search-庆余年: HTTP 500 https://www.piaoys.com/sou/-------------.html?wd=%E5%BA%86%E4%BD%99%E5%B9%B4 | search-斗罗大陆: HTTP 500 https://www.piaoys.com/sou/-------------.html?wd=%E6%96%97%E7%BD%97%E5%A4%A7%E9%99%86 | 判定：该站点当前不可达（连续失败 3 步），已跳过剩余步骤"
+      "home": 70,
+      "categories": 382,
+      "search": 43,
+      "detail": 1,
+      "play": "https://v6.rstu6.com/202311/15/cpAkukr0Dc1/video/index.m3u8",
+      "errors": [],
+      "error": ""
     },
     {
       "site": "xcyycn",
@@ -42,12 +37,12 @@
       "detail": 0,
       "play": "",
       "errors": [
-        "home: HTTP 522 https://www.ixcyy.tv/",
-        "category-1: HTTP 522 https://www.ixcyy.tv/v/1.html",
-        "category-2: HTTP 522 https://www.ixcyy.tv/v/2.html",
+        "home: HTTP 530 https://www.ixcyy.tv/",
+        "category-1: HTTP 530 https://www.ixcyy.tv/v/1.html",
+        "category-2: HTTP 444 https://www.ixcyy.tv/v/2.html",
         "判定：该站点当前不可达（连续失败 3 步），已跳过剩余步骤"
       ],
-      "error": "home: HTTP 522 https://www.ixcyy.tv/ | category-1: HTTP 522 https://www.ixcyy.tv/v/1.html | category-2: HTTP 522 https://www.ixcyy.tv/v/2.html | 判定：该站点当前不可达（连续失败 3 步），已跳过剩余步骤"
+      "error": "home: HTTP 530 https://www.ixcyy.tv/ | category-1: HTTP 530 https://www.ixcyy.tv/v/1.html | category-2: HTTP 444 https://www.ixcyy.tv/v/2.html | 判定：该站点当前不可达（连续失败 3 步），已跳过剩余步骤"
     }
   ]
 }
