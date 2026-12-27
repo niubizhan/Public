@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-26T21:16:04.909Z",
+  "generatedAt": "2026-12-27T21:45:23.585Z",
   "mode": "remote:https://tvbox44-crawler.pages.dev",
-  "durationMs": 82714,
+  "durationMs": 106086,
   "sites": [
     {
       "site": "fofoys",
@@ -25,10 +25,10 @@
       "name": "飘花影视",
       "mode": "remote",
       "home": 70,
-      "categories": 381,
+      "categories": 373,
       "search": 43,
       "detail": 1,
-      "play": "https://vip.lz-cdn3.com/20230319/18183_5535888d/index.m3u8",
+      "play": "https://hn.bfvvs.com/play/QeZB88ep/index.m3u8",
       "errors": [],
       "error": ""
     },
