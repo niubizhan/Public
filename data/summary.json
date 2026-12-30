@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-29T22:59:27.990Z",
+  "generatedAt": "2026-12-30T23:45:15.314Z",
   "mode": "remote:https://tvbox44-crawler.pages.dev",
-  "durationMs": 119770,
+  "durationMs": 123999,
   "sites": [
     {
       "site": "fofoys",
@@ -25,7 +25,7 @@
       "name": "飘花影视",
       "mode": "remote",
       "home": 71,
-      "categories": 375,
+      "categories": 378,
       "search": 43,
       "detail": 1,
       "play": "https://hn.bfvvs.com/play/QeZB88ep/index.m3u8",
